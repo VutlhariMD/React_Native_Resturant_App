@@ -34,3 +34,38 @@ const foods = [
     category: "Chicken",
   },
 ];
+
+
+export default function HomeScreen (){
+  return (
+    <View style={styles.container}>
+    <Text style={styles.text}>  Welcome to our Restaurant!, I am Vutlhari</Text>
+
+    </View>
+
+
+
+  )
+}
+
+const styles = StyleSheet.create({
+  container : {
+   flexDirection: 'row',
+   justifyContent: 'space-around',
+   alignItems: 'center',
+   padding: 20,
+   backgroundColor:'#4e0041',
+  },
+  text: {
+    color: '#FFFF',
+    fontSize:24,
+    fontFamily: 'sans-serif',
+    fontWeight: 'bold',
+    textAlign: 'center',
+    letterSpacing: 1,
+
+  }
+
+
+    
+})
